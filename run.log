@@ -1,0 +1,10 @@
+2026-07-17 10:17:24,399 - INFO - ========== JOB START ==========
+2026-07-17 10:17:24,401 - INFO - Config Loaded
+2026-07-17 10:17:24,401 - INFO - Seed: 42
+2026-07-17 10:17:24,401 - INFO - Window: 5
+2026-07-17 10:17:24,401 - INFO - Version: v1
+2026-07-17 10:17:24,450 - INFO - Rows Loaded: 10000
+2026-07-17 10:17:24,450 - INFO - Computing rolling mean
+2026-07-17 10:17:24,452 - INFO - Generating signals
+2026-07-17 10:17:24,454 - INFO - {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 54, 'seed': 42, 'status': 'success'}
+2026-07-17 10:17:24,454 - INFO - ========== JOB SUCCESS ==========
